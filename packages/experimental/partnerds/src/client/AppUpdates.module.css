@@ -1,0 +1,138 @@
+/* Settings -> General row for App updates: matches GeneralSection separators and dark surface styling. */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 0;
+  border-bottom: 0.5px solid var(--dsw-alias-border-l2);
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.headingText {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  color: var(--dsw-alias-label-primary);
+}
+
+.version {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 18px;
+  color: var(--dsw-alias-label-tertiary);
+}
+
+.version strong {
+  font-weight: 500;
+  color: var(--dsw-alias-label-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.downloadLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 5px 14px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: var(--pd-accent, #d5f58a);
+  color: var(--pd-accent-ink, #19200f);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.downloadLink:hover {
+  background: var(--pd-accent-bright, #e1f8a8);
+}
+
+.statusRow {
+  min-height: 18px;
+  font-size: 12.5px;
+  line-height: 18px;
+}
+
+.statusMuted {
+  color: var(--dsw-alias-label-tertiary);
+}
+
+.statusAvailable {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--pd-accent, #d5f58a);
+  font-weight: 500;
+}
+
+.statusCurrent {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--dsw-alias-state-success-primary, #4ade80);
+}
+
+.statusError {
+  color: var(--dsw-alias-state-error-primary, #f28b82);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--dsw-alias-label-secondary, var(--dsw-alias-label-primary));
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--pd-accent, #d5f58a);
+  cursor: pointer;
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .downloadLink,
+  .actions button,
+  .toggleRow {
+    min-height: 44px;
+  }
+}

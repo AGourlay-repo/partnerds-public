@@ -1,0 +1,91 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`the fictional portfolio has reproducible visible stages, attention, and growth 1`] = `
+{
+  "growth": [
+    {
+      "active": 0,
+      "date": "2026-06-01",
+    },
+    {
+      "active": 1,
+      "date": "2026-07-01",
+    },
+    {
+      "active": 2,
+      "date": "2026-08-01",
+    },
+    {
+      "active": 3,
+      "date": "2026-09-11",
+    },
+  ],
+  "rows": [
+    {
+      "attention": {
+        "overdue": [
+          {
+            "completed": false,
+            "deliverableId": "example:northline-event",
+            "due": "2026-09-09",
+            "evidence": null,
+            "id": "example:northline-check-in",
+            "meetingId": null,
+            "owner": "us",
+            "title": "Confirm the fall planning meeting",
+          },
+        ],
+        "reasons": [],
+        "status": "needs-attention",
+      },
+      "example": true,
+      "name": "Northline Outdoors",
+      "stage": "active",
+    },
+    {
+      "attention": {
+        "overdue": [],
+        "reasons": [
+          "Example assessment: renewal funding is not confirmed.",
+        ],
+        "status": "at-risk",
+      },
+      "example": true,
+      "name": "Cedar Coffee",
+      "stage": "renewal",
+    },
+    {
+      "attention": {
+        "overdue": [],
+        "reasons": [],
+        "status": "unknown",
+      },
+      "example": true,
+      "name": "Fieldwork Co.",
+      "stage": "prospect",
+    },
+    {
+      "attention": {
+        "overdue": [],
+        "reasons": [
+          "Example assessment: campaign update received and next check-in agreed.",
+        ],
+        "status": "on-track",
+      },
+      "example": true,
+      "name": "Harbour Supply",
+      "stage": "active",
+    },
+    {
+      "attention": {
+        "overdue": [],
+        "reasons": [],
+        "status": "unknown",
+      },
+      "example": true,
+      "name": "Sponsorship Team",
+      "stage": "prospect",
+    },
+  ],
+}
+`;

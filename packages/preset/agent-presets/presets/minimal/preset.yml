@@ -1,0 +1,3 @@
+name: Minimal mode
+description: A single-tool coding agent with only a persistent shell.
+order: 3

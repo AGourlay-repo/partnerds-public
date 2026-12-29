@@ -1,0 +1,3 @@
+name: PTC mode
+description: A full-featured coding agent without workflow tools by default; other tools are exposed through the PTC mode SDK so the model combines multi-step operations in one TypeScript program.
+order: 2

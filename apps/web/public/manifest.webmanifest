@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Partnerds",
+  "short_name": "Partnerds",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

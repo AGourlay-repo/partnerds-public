@@ -1,0 +1,6 @@
+{
+  "extends":"../../../tsconfig.base.json",
+  "compilerOptions":{"rootDir":"src","outDir":"lib/types","tsBuildInfoFile":"lib/host.tsbuildinfo"},
+  "include":["src/*.ts"],
+  "references":[{"path":"../../../vendor/cordis"},{"path":"../../../vendor/schemastery"},{"path":"../../util/brand"},{"path":"../../util/atomic-write"},{"path":"../../util/native-command"},{"path":"../../typert/protocol"},{"path":"../../web/web-fetch-http"},{"path":"../../core/agent"},{"path":"../../core/agent-default-model"},{"path":"../../settings/settings"},{"path":"../../client/connection/tsconfig.host.json"},{"path":"../../host/webserver"},{"path":"../../llm/llm"},{"path":"../../core/session"},{"path":"../../core/tools"},{"path":"../../preset/persona"}]
+}

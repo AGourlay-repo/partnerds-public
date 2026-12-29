@@ -1,0 +1,6 @@
+{
+  "extends":"../../../tsconfig.base.client.json",
+  "compilerOptions":{"rootDir":"src","outDir":"lib/types","tsBuildInfoFile":"lib/client.tsbuildinfo"},
+  "include":["src/client","src/domain.ts","src/editing.ts","src/examples.ts","src/partner-import.ts","src/schema.ts","src/schema-v2.ts","src/timeline.ts","src/portfolio-metrics.ts","src/portfolio-schedule.ts","src/dashboard.ts","src/assistant-types.ts","src/model-task.ts","src/tailscale-types.ts","src/meeting-summary.ts","src/agreement-context.ts","src/agreement-overview.ts","src/agreement-proposal.ts","src/pdf-text-record.ts","src/css-modules.d.ts"],
+  "references":[{"path":"../../../vendor/cordis"},{"path":"../../util/brand"},{"path":"../../client/store"},{"path":"../../client/locale"},{"path":"../../client/ui-slots"},{"path":"../../client/ui-settings"},{"path":"../../client/ui-settings-models"},{"path":"../../client/ui-layout"},{"path":"../../client/ui-sidebar"},{"path":"../../client/ui-renderer"},{"path":"../../client/ui-primitives"},{"path":"../../api/gateway/tsconfig.client.json"}]
+}

@@ -1,0 +1,70 @@
+- dialog "Settings":
+  - navigation:
+    - text: Settings
+    - button "General":
+      - img
+      - text: General
+    - button "Models":
+      - img
+      - text: Models
+    - button "Plugins":
+      - img
+      - text: Plugins
+    - button "Agent presets":
+      - img
+      - text: Agent presets
+  - button "Open configuration file"
+  - button "Close":
+    - img
+    - text: Close
+  - heading "Agent presets" [level=2]
+  - paragraph: A preset is the plugin composition one session's agent runs — its tools, prompt, and capabilities. Duplicate an existing one and make it yours, or let the agent draft one for you in Creator mode.
+  - text: Allow switching Agent modes Beta
+  - paragraph: When enabled, new tasks can choose Standard, PTC, Creator, Minimal, and custom modes. When disabled, all new tasks use the default mode (Standard by default; configurable). Only affects new tasks.
+  - switch "Allow switching Agent modes" [checked]
+  - heading "Built-in" [level=3]
+  - list:
+    - listitem:
+      - 'button "New task default: Standard mode" [disabled] [pressed]':
+        - text: Standard mode Built-in New task default Full coding agent with file editing, shell, file and web search, skills, planning, goals, subagents, and workflows.
+        - code: standard
+      - 'button "View: Standard mode"':
+        - img
+        - text: View
+      - 'button "Duplicate: Standard mode"':
+        - img
+        - text: Duplicate
+    - listitem:
+      - 'button "Set as default: PTC mode"':
+        - text: PTC mode Built-in Full coding agent without the workflow tool; other tools are exposed through the PTC mode SDK so the model can combine multi-step operations in one TypeScript program.
+        - code: ptc
+      - 'button "View: PTC mode"':
+        - img
+        - text: View
+      - 'button "Duplicate: PTC mode"':
+        - img
+        - text: Duplicate
+    - listitem:
+      - 'button "Set as default: Minimal mode"':
+        - text: Minimal mode Built-in Single-tool coding agent with a persistent shell.
+        - code: minimal
+      - 'button "View: Minimal mode"':
+        - img
+        - text: View
+      - 'button "Duplicate: Minimal mode"':
+        - img
+        - text: Duplicate
+    - listitem:
+      - 'button "Set as default: Creator mode"':
+        - text: Creator mode Built-in Built for creating custom agent presets, with all Standard mode capabilities plus runtime inspection, plugin experiments, and preset-authoring guidance.
+        - code: cordis
+      - 'button "View: Creator mode"':
+        - img
+        - text: View
+      - 'button "Duplicate: Creator mode"':
+        - img
+        - text: Duplicate
+  - heading "Custom" [level=3]
+  - button "Draft a custom preset with Creator mode":
+    - img
+    - text: Draft a custom preset with Creator mode

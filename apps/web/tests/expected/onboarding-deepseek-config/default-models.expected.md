@@ -1,0 +1,86 @@
+- dialog "Settings":
+  - navigation:
+    - text: Settings
+    - button "General":
+      - img
+      - text: General
+    - button "Models":
+      - img
+      - text: Models
+    - button "Plugins":
+      - img
+      - text: Plugins
+    - button "Agent presets":
+      - img
+      - text: Agent presets
+  - button "Open configuration file"
+  - button "Close":
+    - img
+    - text: Close
+  - heading "Models" [level=2]
+  - paragraph: Enter your API keys to use models from the following providers.
+  - list:
+    - listitem:
+      - text: DeepSeek
+      - img "API key configured"
+      - button "Edit DeepSeek (deepseek-official)": Edit
+      - text: DeepSeek deepseek-official API key
+      - textbox "API key":
+        - /placeholder: Configured — enter a new value to replace
+      - group:
+        - text: Customized settings Base URL
+        - textbox "Base URL":
+          - /placeholder: https://api.deepseek.com
+        - region "Models":
+          - text: Models Using the adapter defaults
+          - textbox "Model ID 1":
+            - /placeholder: Model ID
+            - text: deepseek-flash
+          - textbox "Display name 1":
+            - /placeholder: Display name
+            - text: DeepSeek-V41-Flash
+          - button "Capacities 1":
+            - img
+          - button "Delete model 1":
+            - img
+          - textbox "Model ID 2":
+            - /placeholder: Model ID
+            - text: deepseek-v4-flash
+          - textbox "Display name 2":
+            - /placeholder: Display name
+            - text: DeepSeek-V4-Flash
+          - button "Capacities 2":
+            - img
+          - button "Delete model 2":
+            - img
+          - textbox "Model ID 3":
+            - /placeholder: Model ID
+            - text: deepseek-v4-pro
+          - textbox "Display name 3":
+            - /placeholder: Display name
+            - text: DeepSeek-V4-Pro
+          - button "Capacities 3":
+            - img
+          - button "Delete model 3":
+            - img
+          - textbox "Model ID 4":
+            - /placeholder: Model ID
+            - text: deepseek-v4-flash-vision-exp
+          - textbox "Display name 4":
+            - /placeholder: Display name
+            - text: DeepSeek-V4-Flash-Vision-Exp
+          - button "Capacities 4":
+            - img
+          - button "Delete model 4":
+            - img
+          - button "Add model":
+            - img
+            - text: Add model
+      - button "Cancel"
+      - button "Apply"
+  - button "Add provider":
+    - img
+    - text: Add provider
+  - button "Add a custom provider":
+    - img
+    - text: Add a custom provider

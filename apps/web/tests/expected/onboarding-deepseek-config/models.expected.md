@@ -1,0 +1,65 @@
+- dialog "Settings":
+  - navigation:
+    - text: Settings
+    - button "General":
+      - img
+      - text: General
+    - button "Models":
+      - img
+      - text: Models
+    - button "Plugins":
+      - img
+      - text: Plugins
+    - button "Agent presets":
+      - img
+      - text: Agent presets
+  - button "Open configuration file"
+  - button "Close":
+    - img
+    - text: Close
+  - heading "Models" [level=2]
+  - paragraph: Enter your API keys to use models from the following providers.
+  - list:
+    - listitem:
+      - text: DeepSeek
+      - img "API key configured"
+      - button "Edit DeepSeek (deepseek-official)": Edit
+      - text: DeepSeek deepseek-official API key
+      - textbox "API key":
+        - /placeholder: Configured — enter a new value to replace
+      - group:
+        - text: Customized settings Base URL
+        - textbox "Base URL":
+          - /placeholder: https://api.deepseek.com
+        - region "Models":
+          - text: Models Customized model catalog
+          - button "Restore defaults"
+          - textbox "Model ID 1":
+            - /placeholder: Model ID
+            - text: private-preview
+          - textbox "Display name 1":
+            - /placeholder: Display name
+            - text: Private Preview
+          - button "Capacities 1" [expanded]:
+            - img
+          - button "Delete model 1":
+            - img
+          - text: Context window
+          - textbox "Context window 1":
+            - /placeholder: 1M
+            - text: "131072"
+          - text: Max output tokens
+          - textbox "Max output tokens 1":
+            - /placeholder: 256K
+            - text: 64K
+          - button "Add model":
+            - img
+            - text: Add model
+      - button "Cancel"
+      - button "Apply"
+  - button "Add provider":
+    - img
+    - text: Add provider
+  - button "Add a custom provider":
+    - img
+    - text: Add a custom provider

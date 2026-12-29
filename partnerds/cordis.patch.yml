@@ -1,0 +1,26 @@
+# Opt-in Partnerds public preview composition; the ordinary web profile remains available.
+- id: ui-sidebar
+  disabled: true
+- id: ui-settings-plugins
+  disabled: true
+- id: ui-settings-plugin-inventory
+  disabled: true
+- id: plugin-inventory
+  disabled: true
+- insert:
+    - id: partnerds
+      name: ../packages/experimental/partnerds/lib/index.js
+      config:
+        examplePortfolioOnly: false
+        defaultMode: examples
+        storageScope: public
+        pro: false
+        allowExternalLogoLookup: false
+        autoSummarize: false
+        deviceSharingEnabled: true
+        lanSharingEnabled: false
+        tailscaleMode: system
+        updateCheck:
+          enabled: true
+          repo: AGourlay-repo/partnerds-public
+          currentVersion: 0.2.0
